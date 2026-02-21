@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "organization": "CopilotKit",
+  "date": "February 2026",
+  "abstract": "Description of this skill and what it covers.",
+  "references": [
+    "https://docs.copilotkit.ai"
+  ]
+}

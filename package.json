@@ -1,0 +1,30 @@
+{
+  "name": "copilotkit-skills",
+  "version": "1.0.0",
+  "description": "Rule-based best practices for building agentic applications with CopilotKit, optimized for AI agents and LLMs.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GeneralJerel/copilotkit-skills.git"
+  },
+  "keywords": [
+    "copilotkit",
+    "agent-skills",
+    "ai-agents",
+    "llm",
+    "react",
+    "ag-ui",
+    "generative-ui",
+    "best-practices"
+  ],
+  "scripts": {
+    "build": "tsx scripts/build.ts",
+    "validate": "tsx scripts/validate.ts",
+    "extract-tests": "tsx scripts/extract-tests.ts",
+    "dev": "tsx scripts/build.ts && tsx scripts/validate.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}
